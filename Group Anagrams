@@ -1,5 +1,0 @@
-49. Group Anagrams
-
-Two logics 
- 1.sort both the string , if both the strings match then it is anagrams
- 2.count frequnaces of each character in a string if same frequences characters found then it also anagrams
